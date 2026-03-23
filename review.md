@@ -20,7 +20,8 @@
 - https://github.com/microsoft/Microsoft.Unity.Analyzers/blob/main/doc/index.md
 
 ## 邏輯品質檢查
-- 
+- https://github.com/anthropics/claude-code-security-review/blob/main/.claude/commands/security-review.md
 
 ## 專案知識檢查
-- 
+- 抽取 guideline
+- https://docs.google.com/presentation/d/1bVM_Ckg7Qs-PrOX0g-Mqnx4HN0U41wRKZmLkYRy09CA/edit?usp=sharing
